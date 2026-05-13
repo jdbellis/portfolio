@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Filmmaker & Writer</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --text-primary: #e0e0e0;
+            --text-secondary: #a0a0a0;
+            --accent: #d4af37; /* Cinematic Gold */
+            --accent-hover: #b5952f;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Typography */
+        h1, h2, h3 {
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+        
+        /* Courier is the standard for scripts */
+        .script-font {
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            border-bottom: 1px solid #333;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: var(--text-secondary);
+            font-size: 1.2rem;
+        }
+
+        /* Navigation / Socials */
+        .social-links {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: var(--accent);
+            color: var(--bg-color);
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid #333;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: var(--accent);
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        /* Portfolio Grid */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--accent);
+        }
+
+        /* Video Placeholder */
+        .video-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+            border-bottom: 1px solid #333;
+        }
+
+        /* Writing Samples Specifics */
+        .writing-sample {
+            background-color: #fff;
+            color: #000;
+            padding: 20px;
+            margin: 10px 0;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        .request-btn-container {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .btn-large {
+            font-size: 1.2rem;
+            padding: 15px 30px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>YOUR NAME</h1>
+        <p>Screenwriter | Editor | Director</p>
+        
+        <div class="social-links">
+            <!-- Replace # with your actual links -->
+            <a href="https://linkedin.com/in/yourprofile" class="btn" target="_blank">LinkedIn</a>
+            <a href="https://upwork.com/freelancers/yourprofile" class="btn" target="_blank">Upwork</a>
+            <a href="mailto:your.email@simplelogin.com" class="btn">Contact Me</a>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <!-- SCREENWRITING SECTION (Priority 1) -->
+        <section id="writing">
+            <h2 class="section-title">Screenwriting</h2>
+            <p style="text-align: center; max-width: 600px; margin: 0 auto 40px auto; color: var(--text-secondary);">
+                I focus on tight structure and character-driven dialogue. 
+                Full scripts are available upon request for verified industry professionals.
+            </p>
+
+            <div class="portfolio-grid">
+                <!-- Sample 1 -->
+                <div class="card">
+                    <!-- Placeholder for a "Spec Page" image -->
+                    <div class="video-placeholder" style="background: #2a2a2a; color: #fff;">
+                        [Spec Page Sample #1]
+                    </div>
+                    <div class="card-content">
+                        <h3>Project Title: The Midnight Protocol</h3>
+                        <p><strong>Genre:</strong> Sci-Fi Thriller</p>
+                        <p>A rogue archivist discovers a conspiracy hidden in the city's code.</p>
+                        <p class="script-font" style="font-size: 0.8rem; color: #888;">"The cursor blinked. It wasn't just waiting; it was judging."</p>
+                    </div>
+                </div>
+
+                <!-- Sample 2 -->
+                <div class="card">
+                    <div class="video-placeholder" style="background: #2a2a2a; color: #fff;">
+                        [Spec Page Sample #2]
+                    </div>
+                    <div class="card-content">
+                        <h3>Project Title: Echoes of Summer</h3>
+                        <p><strong>Genre:</strong> Dramedy</p>
+                        <p>Three estranged siblings try to sell their family home but can't leave.</p>
+                        <p class="script-font" style="font-size: 0.8rem; color: #888;">"We're not staying for the house. We're staying because we're terrified of the outside."</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="request-btn-container">
+                <!-- Replace with your SimpleLogin/AnonAddy alias -->
+                <a href="mailto:scripts@yourname.simplelogin.com?subject=Screenplay Request" class="btn btn-large">
+                    Request Full Scripts
+                </a>
+            </div>
+        </section>
+
+        <!-- EDITING SECTION (Priority 2) -->
+        <section id="editing">
+            <h2 class="section-title">Editing</h2>
+            <div class="portfolio-grid">
+                <div class="card">
+                    <div class="video-placeholder">
+                        [Editing Reel Placeholder]
+                    </div>
+                    <div class="card-content">
+                        <h3>Editing Reel 2024</h3>
+                        <p>A compilation of my best cuts, color grading, and sound design work.</p>
+                        <p><em>Tools: Premiere Pro, DaVinci Resolve</em></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DIRECTING SECTION (Priority 3) -->
+        <section id="directing">
+            <h2 class="section-title">Directing</h2>
+            <div class="portfolio-grid">
+                <div class="card">
+                    <div class="video-placeholder">
+                        [Short Film Placeholder]
+                    </div>
+                    <div class="card-content">
+                        <h3>Short Film: "The Last Bus"</h3>
+                        <p>Written and Directed by You.</p>
+                        <p>A look at isolation in modern cities.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Your Name. All rights reserved.</p>
+        <p>Designed with solidarity and caffeine.</p>
+    </footer>
+
+</body>
+</html>
